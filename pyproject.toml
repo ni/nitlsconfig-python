@@ -5,7 +5,7 @@ license = "MIT"
 description = "Python API for reading nitlsconfig configurations and creating NI gRPC Device client channels from them"
 authors = [{name = "NI", email = "opensource@ni.com"}]
 maintainers = [
-  {name = "Philip Thong", email = "philip.thong@emerson.com"},
+  {name = "Alison Montag", email = "alison.montag@emerson.com"},
 ]
 readme = "README.md"
 keywords = ["nitlsconfig", "tls", "mtls", "grpc", "configuration"]
