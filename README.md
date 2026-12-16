@@ -12,6 +12,8 @@ Installed and imported as `nitlsconfig`; developed at
 
 ## Install
 
+New releases require Python 3.10 or later. Python 3.9 users can install `nitlsconfig==1.0.0`.
+
 Reading NI TLS configuration is pure Python and has no third-party dependencies:
 
 - `pip install nitlsconfig`
