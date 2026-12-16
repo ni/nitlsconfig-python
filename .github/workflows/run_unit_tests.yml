@@ -29,6 +29,9 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - name: Set up Poetry
         uses: ni/python-actions/setup-poetry@edaf1454897cb4cd5f6fc0757cb62dee455e57fd # v0.10.1
+        with:
+          # Poetry 2.3+ requires Python 3.10+; 2.4.3 matches the action's default.
+          poetry-version: ${{ matrix.python-version == '3.9' && '2.2.1' || '2.4.3' }}
       - name: Cache virtualenv
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
